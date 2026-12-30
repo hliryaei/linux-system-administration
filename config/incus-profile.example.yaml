@@ -1,0 +1,14 @@
+# Example fragment; requires an authorized pre-existing OVS bridge and storage pool.
+# Review before merging with an existing profile.
+config: {}
+description: Example bridged lab profile
+devices:
+  eth0:
+    name: eth0
+    nictype: bridged
+    parent: lab-ovs
+    type: nic
+  root:
+    path: /
+    pool: default
+    type: disk

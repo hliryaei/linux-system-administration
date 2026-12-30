@@ -1,0 +1,17 @@
+# Illustrative only; ensure the uplink name and addressing match your own network.
+# Verify the merged Netplan configuration from a working console before applying.
+network:
+  version: 2
+  renderer: networkd
+  ethernets:
+    enp0s1:
+      dhcp4: false
+      dhcp6: false
+      accept-ra: false
+  bridges:
+    lab-ovs:
+      openvswitch: {}
+      interfaces: [enp0s1]
+      dhcp4: true
+      dhcp6: false
+      accept-ra: true

@@ -1,0 +1,25 @@
+# Credentials, account data, certificates and temporary exports
+.env
+.env.*
+*.ovpn
+*.pem
+*.key
+*.crt
+*.pfx
+*.p12
+id_ed25519*
+*passwd*
+*.log
+private/
+exports/
+# VM disks and firmware
+*.qcow2
+*.raw
+*.img
+*.vdi
+*.vmdk
+*.fd
+# Source reports and local artifacts
+*.docx
+*.pdf
+.DS_Store
